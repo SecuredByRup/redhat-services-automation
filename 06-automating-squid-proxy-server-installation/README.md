@@ -73,23 +73,23 @@ all:
 
 ### 1. Project Directory Structure & Ansible Version
 * **Description:** Verifying the local workspace hierarchy and Ansible runtime environment.
-* ![Project Structure and Ansible Version](assets/01-project-structure-and-ansible-version.png)
+* ![Project Structure and Ansible Version](images/01-project-structure-and-ansible-version.png)
 
 ### 2. Squid Installation Playbook Execution
 * **Description:** Successful execution of `install-squid.yml` showing clean task execution and `failed=0` play recap.
-* ![Squid Installation Playbook Recap](assets/02-squid-installation-playbook-recap.png)
+* ![Squid Installation Playbook Recap](images/02-squid-installation-playbook-recap.png)
 
 ### 3. Advanced Configuration Playbook Deployment
 * **Description:** Deploying Jinja2 templates (`squid.conf.j2`, `blocked_domains.j2`), validating syntax, and triggering service handlers.
-* ![Advanced Configuration Execution](assets/03-advanced-configuration-playbook-execution.png)
+* ![Advanced Configuration Execution](images/03-advanced-configuration-playbook-execution.png)
 
 ### 4. Proxy Testing & Validation Playbook
 * **Description:** Running server-side validation tasks (`test-squid.yml`) confirming port `3128` listening state and cache/access log recording.
-* ![Proxy Testing Playbook Execution](assets/04-proxy-testing-playbook-execution.png)
+* ![Proxy Testing Playbook Execution](images/04-proxy-testing-playbook-execution.png)
 
 ### 5. Manual Curl Testing & Blocked Domain Verification
 * **Description:** Testing proxy routing via `curl -x 127.0.0.1:3128`, confirming successful traffic fetch on allowed sites and security enforcement on restricted domains.
-* ![Manual Curl Testing and Blocked Domains](assets/05-manual-curl-testing-and-blocked-domains.png)
+* ![Manual Curl Testing and Blocked Domains](images/05-manual-curl-testing-and-blocked-domains.png)
 
 ---
 
