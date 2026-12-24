@@ -36,16 +36,15 @@ This repository contains the configuration playbooks, Jinja2 templates, and auto
 
 ## Screenshot Mapping Reference
 
-| Original Screenshot Name | Renamed Image File Path | Description / Context |
-|---|---|---|
-| `Screenshot (866).png` | `images/complete-setup-execution.png` | Shows ad-hoc ping verification & `complete-setup.yml` playbook execution. |
-| `Screenshot (867).png` | `images/user-management-execution.png` | Shows `user-management.yml` creating user groups, accounts, and directory trees. |
-| `Screenshot (868).png` | `images/sudo-config-execution.png` | Shows `sudo-config.yml` setting up sudoers permissions and user passwords. |
-| `Screenshot (869).png` | `images/user-audit-execution.png` | Shows execution of `user-audit.yml` and output of sudo user checks. |
-| `Screenshot (870).png` | `images/user-audit-report-output.png` | Shows generated `/var/log/ansible-audit/` user audit report. |
-| `Screenshot (871).png` | `images/service-status-verification-1.png` | Verification of Apache HTTP Server and MariaDB services running on `node1`. |
-| `Screenshot (872).png` | `images/service-status-verification-2.png` | Verification of Apache HTTP Server and MariaDB services running on `node2`. |
-
+| Image File Path | Description / Context |
+|---|---|
+| `images/complete-setup-execution.png` | Shows ad-hoc ping verification & `complete-setup.yml` playbook execution. |
+| `images/user-management-execution.png` | Shows `user-management.yml` creating user groups, accounts, and directory trees. |
+| `images/sudo-config-execution.png` | Shows `sudo-config.yml` setting up sudoers permissions and user passwords. |
+| `images/user-audit-execution.png` | Shows execution of `user-audit.yml` and output of sudo user checks. |
+| `images/user-audit-report-output.png` | Shows generated `/var/log/ansible-audit/` user audit report. |
+| `images/service-status-verification-1.png` | Verification of Apache HTTP Server and MariaDB services running on `node1`. |
+| `images/service-status-verification-2.png` | Verification of Apache HTTP Server and MariaDB services running on `node2`. |
 ---
 
 ## Lab Execution & Implementation
@@ -90,4 +89,4 @@ Final service checks confirm that all target environments maintain active states
 ---
 
 ## Conclusion
-Lab 1 successfully demonstrates core **Red Hat Ansible Automation** capabilities, transitioning manual administrative workflows into repeatable, idempotent playbooks. By enforcing structured user management, secure privilege escalation, and automated auditing, this project establishes a solid foundation for advanced enterprise cloud infrastructure management and DevOps pipelines.
+This lab successfully demonstrates core **Red Hat Ansible Automation** capabilities, transitioning manual administrative workflows into repeatable, idempotent playbooks. By enforcing structured user management, secure privilege escalation, and automated auditing, this project establishes a solid foundation for advanced enterprise cloud infrastructure management and DevOps pipelines.
