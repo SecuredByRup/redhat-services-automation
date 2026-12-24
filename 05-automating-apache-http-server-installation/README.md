@@ -53,7 +53,7 @@ ansible --version
 find . -maxdepth 3
 ```
 
-![Project Structure and Ansible Check](assets/01-project-structure-and-ansible-version.png)
+![Project Structure and Ansible Check](images/01-project-structure-and-ansible-version.png)
 
 ### 2. Base Apache Installation Playbook
 Execute `playbooks/apache-install.yml` to install HTTPD, start and enable the systemd service, configure standard HTTP/HTTPS firewall rules, and deploy a basic index landing page:
@@ -62,7 +62,7 @@ Execute `playbooks/apache-install.yml` to install HTTPD, start and enable the sy
 ansible-playbook -i inventory/hosts.yml playbooks/apache-install.yml -K
 ```
 
-![Base Apache Installation Playbook Execution](assets/02-installation-and-test-playbook-recap.png)
+![Base Apache Installation Playbook Execution](images/02-installation-and-test-playbook-recap.png)
 
 ### 3. Automated Validation and Health Check Playbook
 Execute `playbooks/test-apache.yml` to run continuous integration tests against the deployment. The playbook checks:
@@ -77,7 +77,7 @@ Execute `playbooks/test-apache.yml` to run continuous integration tests against 
 ansible-playbook -i inventory/hosts.yml playbooks/test-apache.yml -K
 ```
 
-![Test Playbook Execution and Play Recap](assets/03-test-playbook-recap-and-404-curl.png)
+![Test Playbook Execution and Play Recap](images/03-test-playbook-recap-and-404-curl.png)
 
 ---
 
@@ -90,7 +90,7 @@ Requesting a non-existent endpoint confirms that Apache serves our custom templa
 curl -s http://localhost/nonexistent-page
 ```
 
-![Custom 404 Error Page Curl Verification](assets/04-custom-404-and-test-report-curl.png)
+![Custom 404 Error Page Curl Verification](images/04-custom-404-and-test-report-curl.png)
 
 ### Generated HTML Test Report Verification
 Verify that the automated test playbook successfully compiled the `test-report.html` file in `/var/www/html/`:
@@ -99,7 +99,7 @@ Verify that the automated test playbook successfully compiled the `test-report.h
 curl -s http://localhost/test-report.html | head -n 30
 ```
 
-![Generated HTML Test Report Output](assets/05-test-report-verification-curl.png)
+![Generated HTML Test Report Output](images/05-test-report-verification-curl.png)
 
 ---
 
