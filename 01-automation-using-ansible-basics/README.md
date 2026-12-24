@@ -36,8 +36,6 @@ This repository contains the configuration playbooks, Jinja2 templates, and auto
 
 ## Screenshot Mapping Reference
 
-Before committing images to your repository, rename your screenshots according to the following mapping guide:
-
 | Original Screenshot Name | Renamed Image File Path | Description / Context |
 |---|---|---|
 | `Screenshot (866).png` | `images/complete-setup-execution.png` | Shows ad-hoc ping verification & `complete-setup.yml` playbook execution. |
